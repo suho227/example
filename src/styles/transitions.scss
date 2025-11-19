@@ -1,0 +1,10 @@
+@use './variables' as *;
+
+@media (prefers-reduced-motion: reduce) {
+  .slide-enter-active, .slide-leave-active { transition: none !important; }
+}
+.slide-enter-active, .slide-leave-active {
+  transition: transform $dur-normal $ease, opacity $dur-normal $ease;
+}
+.slide-enter-from  { transform: translateX(16px);  opacity: 0; }
+.slide-leave-to    { transform: translateX(-16px); opacity: 0; }

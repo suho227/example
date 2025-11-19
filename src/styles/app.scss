@@ -1,0 +1,20 @@
+/* src/assets/styles/app.scss */
+@use "sass:color";
+@use "sass:math";
+
+/* Bootstrap 전체 엔트리포인트만 모듈로 로드 */
+@use "bootstrap/scss/bootstrap" as *;
+
+/* 프로젝트 커스텀 (네임스페이스 필요 없으면 as * 권장) */
+@use './variables' as *;
+@use './mixins' as *;
+@use './reset';
+@use './navbar';
+@use './layout';
+@use './components';
+@use './transitions';
+
+body {
+  font-family: 'Noto Sans JP', sans-serif;
+  background-color: #f8f9fa;
+}

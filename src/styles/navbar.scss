@@ -1,0 +1,9 @@
+@use './variables' as *;
+
+.gh-navbar {
+  // 필요하면 오버라이드
+  background-color: $color-bg !important;
+
+  .navbar-brand { font-weight: 700; }
+  .nav-link.router-link-exact-active { background: $color-bg-active; border-radius: 4px; }
+}

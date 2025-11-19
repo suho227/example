@@ -1,0 +1,21 @@
+@use './variables' as *;
+@use './mixins' as m;   /* 별칭으로 가져와서 충돌 방지 */
+
+.main-content { @include m.container; }
+.container    { padding: $space-2; max-width: 720px; margin: 0 auto; }
+.card         { border: 1px solid $color-border; border-radius: $radius-lg; padding: $space-3; }
+/* 카드 정렬용 공통 그리드 */
+.rooms-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;                 /* カード間の余白 */
+  align-items: start;        /* カードの上揃え */
+}
+
+/* ブレークポイントで列数を落とす */
+@media (max-width: 1200px) {
+  .rooms-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 640px) {
+  .rooms-grid { grid-template-columns: 1fr; }
+}

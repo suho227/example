@@ -1,0 +1,24 @@
+/* src/assets/styles/mixins.scss */
+@use './variables' as *;
+
+@mixin container {
+  max-width: $container-max;
+  margin: 0 auto;
+  padding: $space-2;
+}
+
+@mixin button-reset {
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  padding: $space-1 $space-2;
+  cursor: pointer;
+}
+
+@mixin hover-bg($bg) {
+  transition: background-color $dur-fast $ease;
+  &:hover { background-color: $bg; }
+}
+
+// 반응형 유틸
+$bp-md: 768px;
+@mixin md { @media (min-width: #{$bp-md}) { @content; } }

@@ -1,0 +1,53 @@
+{
+  "name": "guesthouse_reservation",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "serve": "tsx serve/index.ts",
+    "server": "tsx serve/index.ts",
+    "dev": "vite",
+    "dev:full": "concurrently \"npm run server\" \"npm run dev\"",
+    "build": "vue-tsc -b && vite build",
+    "typecheck:server": "tsc -p tsconfig.server.json --noEmit",
+    "dev:server": "tsx serve/index.ts",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@aws-sdk/client-ses": "^3.914.0",
+    "better-sqlite3": "^12.4.1",
+    "bootstrap": "^5.3.8",
+    "bootstrap-vue-3": "^0.5.1",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "nodemailer": "^7.0.9",
+    "vue": "^3.5.22",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@types/node": "^24.8.1",
+    "@vitejs/plugin-vue": "^6.0.1",
+    "@vue/tsconfig": "^0.8.1",
+    "@vue/typescript-plugin": "^3.1.1",
+    "concurrently": "^9.2.1",
+    "sass": "^1.93.2",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.7",
+    "vue-tsc": "^3.1.1"
+  },
+  "compilerOptions": {
+    "moduleResolution": "Bundler",
+    "types": [
+      "vite/client"
+    ],
+    "typeRoots": [
+      "./node_modules/@types",
+      "./src/types"
+    ],
+    "skipLibCheck": true
+  }
+}
